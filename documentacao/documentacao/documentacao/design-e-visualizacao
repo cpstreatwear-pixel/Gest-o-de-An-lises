@@ -1,0 +1,1213 @@
+# Design e Visualização — BI Gestão de Análises
+
+## 1. Visão geral
+
+O design do BI de Gestão de Análises foi desenvolvido com foco no acompanhamento dos resultados laboratoriais, na gestão das amostras e no monitoramento da destinação dos produtos industriais.
+
+A solução integra informações relacionadas às análises microbiológicas, aos volumes de produção, à situação das amostras e aos critérios de destinação dos produtos.
+
+O relatório possui uma arquitetura visual padronizada, aplicada às diferentes páginas de acompanhamento, permitindo que os usuários utilizem os mesmos recursos analíticos independentemente do mercado, programa de monitoramento ou categoria de produto selecionada.
+
+A estrutura contempla indicadores consolidados, gráficos analíticos, segmentações, tooltips, páginas de drill-through, tabelas detalhadas e indicadores de permanência das amostras no laboratório.
+
+## 2. Objetivos do design
+
+- Centralizar as informações relacionadas às análises laboratoriais.
+- Padronizar a apresentação das informações entre os diferentes mercados.
+- Facilitar o acompanhamento das amostras.
+- Monitorar os volumes de produção liberados, pendentes e redestinados.
+- Identificar os motivos de redestinação.
+- Acompanhar os resultados microbiológicos.
+- Monitorar a presença e ausência de Salmonella spp.
+- Identificar produtos com análises pendentes.
+- Acompanhar o tempo de permanência das amostras no laboratório.
+- Permitir consultas individualizadas dos registros.
+- Disponibilizar diferentes níveis de aprofundamento analítico.
+- Reduzir a necessidade de consultas manuais às bases de dados.
+- Facilitar a utilização do relatório pelos profissionais do Controle de Qualidade.
+- Preservar a identidade visual institucional.
+- Apoiar a tomada de decisão.
+
+## 3. Identidade visual
+
+### 3.1. Paleta de cores
+
+A identidade visual foi desenvolvida considerando o padrão institucional da organização e a diferenciação das situações operacionais.
+
+| Cor | Aplicação |
+|---|---|
+| Vermelho institucional | Cabeçalhos e elementos de identidade visual. |
+| Branco | Fundo das páginas e componentes analíticos. |
+| Cinza | Informações complementares e elementos de organização. |
+| Preto | Indicadores, títulos e informações principais. |
+| Verde | Produtos liberados e ausência de Salmonella spp. |
+| Amarelo | Produtos pendentes e sinalização de permanência. |
+| Laranja | Destaque de determinadas faixas de permanência. |
+| Vermelho | Produtos redestinados, não conformidades e presença de Salmonella spp. |
+| Dourado | Contornos dos cartões de indicadores. |
+| Vinho | Elementos de interação e informações contextuais. |
+
+A utilização das cores permite identificar rapidamente as situações operacionais, respeitando as legendas e os critérios específicos de cada visualização.
+
+### 3.2. Componentes visuais
+
+A estrutura visual contempla:
+
+- Cabeçalhos institucionais.
+- Segmentações posicionadas na região superior.
+- Cartões de indicadores com bordas arredondadas.
+- Contornos dourados nos cartões.
+- Sombreamento dos componentes.
+- Fundo predominantemente branco.
+- Gráficos de colunas.
+- Gráficos de rosca.
+- Gráficos de linhas.
+- Tabelas de detalhamento.
+- Formatação condicional.
+- Informações contextuais por tooltip.
+- Botões de retorno.
+- Separação visual entre os componentes analíticos.
+
+## 4. Padronização global do relatório
+
+### 4.1. Conceito de padronização
+
+O relatório foi desenvolvido utilizando uma estrutura visual e funcional replicada entre as diferentes páginas de acompanhamento.
+
+A padronização não se restringe à identidade visual, abrangendo também a organização dos indicadores, os recursos de interação, os mecanismos de navegação e as páginas de aprofundamento.
+
+Cada página apresenta informações relacionadas ao seu respectivo contexto operacional, preservando a metodologia de apresentação adotada no projeto.
+
+### 4.2. Elementos padronizados
+
+| Elemento | Aplicação |
+|---|---|
+| Identidade visual | Padronização institucional entre páginas. |
+| Indicadores consolidados | Apresentação das principais informações operacionais. |
+| Segmentações | Contextualização temporal e operacional. |
+| Gráficos de volume | Distribuição da produção por situação. |
+| Gráficos de amostras | Distribuição quantitativa e percentual. |
+| Resultados microbiológicos | Acompanhamento das análises aplicáveis. |
+| Motivos de redestinação | Identificação das ocorrências relacionadas. |
+| Tooltips | Apresentação de informações complementares. |
+| Drill-through | Acesso às páginas de aprofundamento. |
+| Tabelas detalhadas | Consulta dos registros individualizados. |
+| Indicadores de permanência | Monitoramento das amostras pendentes. |
+| Formatação condicional | Diferenciação visual das classificações. |
+| Botões de retorno | Padronização da navegação. |
+
+### 4.3. Benefícios da padronização
+
+- Redução da curva de aprendizagem.
+- Continuidade visual entre páginas.
+- Facilidade de navegação.
+- Uniformidade na apresentação dos indicadores.
+- Facilidade de manutenção.
+- Consistência na experiência do usuário.
+- Reutilização da arquitetura analítica.
+- Redução da necessidade de treinamento específico para cada página.
+- Preservação das particularidades operacionais de cada mercado.
+
+A padronização da interface não implica a utilização de regras de negócio idênticas para todos os mercados. Os critérios específicos de cada contexto devem ser preservados.
+
+## 5. Arquitetura das páginas
+
+### 5.1. Páginas principais
+
+| Página | Contexto de acompanhamento |
+|---|---|
+| Salmonella Geral | Monitoramento geral relacionado à Salmonella. |
+| CMS África | Acompanhamento das análises e destinações de CMS África. |
+| Europa | Acompanhamento das informações relacionadas ao mercado europeu. |
+| KFC | Monitoramento das análises, produção e destinação dos produtos KFC. |
+| IN 20 | Acompanhamento das informações relacionadas ao programa IN 20. |
+| Arábia Saudita | Monitoramento das informações relacionadas ao mercado correspondente. |
+| Peru | Monitoramento das informações relacionadas ao mercado correspondente. |
+| Meio Peito Salgado | Acompanhamento das análises e destinações da categoria de produto. |
+| Rússia | Monitoramento das informações relacionadas ao mercado correspondente. |
+
+### 5.2. Páginas de aprofundamento
+
+A arquitetura contempla páginas complementares destinadas ao detalhamento das situações operacionais.
+
+Os principais grupos de aprofundamento são:
+
+- Produtos liberados.
+- Produtos pendentes.
+- Produtos redestinados.
+
+A estrutura é replicada entre as páginas de acompanhamento, respeitando os campos, filtros e regras aplicáveis a cada contexto.
+
+### 5.3. Arquitetura conceitual
+
+```text
+BI Gestão de Análises
+        |
+        +-- Salmonella Geral
+        +-- CMS África
+        +-- Europa
+        +-- KFC
+        +-- IN 20
+        +-- Arábia Saudita
+        +-- Peru
+        +-- Meio Peito Salgado
+        +-- Rússia
+                |
+                v
+     Estrutura analítica padronizada
+                |
+                +-- Indicadores consolidados
+                +-- Gráficos de distribuição
+                +-- Resultados microbiológicos
+                +-- Motivos de redestinação
+                +-- Tooltips
+                |
+                v
+           Drill-through
+                |
+                +-- Liberados
+                +-- Pendentes
+                +-- Redestinados
+```
+
+A arquitetura representa a metodologia de organização do relatório e não a quantidade física de páginas existentes no arquivo Power BI.
+
+## 6. Estrutura visual das páginas principais
+
+As páginas principais apresentam uma organização destinada à consulta rápida dos indicadores e ao aprofundamento das informações.
+
+```text
++-----------------------------------------------------+
+| Identidade institucional e segmentações             |
++-----------------------------------------------------+
+| Liberadas | Pendentes | Redestinadas | Produção      |
++-------------------------+---------------------------+
+| Volume por destinação   | Amostras por destinação   |
++-------------------------+---------------------------+
+| Motivos de redestinação | Resultados microbiológicos|
++-------------------------+---------------------------+
+```
+
+A distribuição dos componentes segue uma estrutura padronizada, com adequações relacionadas às necessidades analíticas de cada mercado ou programa.
+
+A organização prioriza inicialmente os indicadores consolidados, seguidos pelas informações relacionadas aos volumes, às amostras e aos resultados laboratoriais.
+
+## 7. Indicadores consolidados
+
+As páginas de acompanhamento apresentam cartões destinados à visualização dos principais indicadores operacionais.
+
+| Indicador | Finalidade |
+|---|---|
+| Amostras Liberadas | Apresentar a quantidade de amostras classificadas como liberadas. |
+| Amostras Pendentes | Apresentar a quantidade de amostras classificadas como pendentes. |
+| Amostras Redestinadas | Apresentar a quantidade de amostras classificadas como redestinadas. |
+| Volume Total | Apresentar o volume de produção contabilizado no contexto selecionado. |
+| Produção (KG) | Apresentar o volume de produção em quilogramas. |
+
+Os indicadores são contextualizados conforme a página, as segmentações e as medidas utilizadas no modelo.
+
+### 7.1. Quantidade de amostras
+
+Os indicadores quantitativos permitem acompanhar a situação das amostras relacionadas aos diferentes contextos de monitoramento.
+
+A apresentação consolidada facilita a identificação da distribuição entre amostras liberadas, pendentes e redestinadas.
+
+### 7.2. Volume de produção
+
+Os indicadores de volume permitem contextualizar a quantidade de produção associada ao acompanhamento das análises.
+
+A apresentação pode utilizar quilogramas ou toneladas, conforme a configuração da página.
+
+### 7.3. Diferenciação entre amostras e volume
+
+A quantidade de amostras e o volume de produção representam informações de naturezas distintas.
+
+Uma amostra pode estar associada a diferentes volumes de produção.
+
+Consequentemente, a proporção de amostras de determinada situação não representa diretamente a proporção do volume produtivo correspondente.
+
+A disponibilização de ambas as informações permite acompanhar separadamente os aspectos quantitativos das amostras e os volumes industriais envolvidos.
+
+## 8. Segmentações e filtros
+
+### 8.1. Segmentações temporais
+
+| Segmentação | Finalidade |
+|---|---|
+| Ano | Seleção do período anual. |
+| Mês | Seleção de um ou mais meses. |
+| Dia | Seleção do dia correspondente. |
+
+A utilização conjunta das segmentações permite acompanhar diferentes períodos e realizar consultas específicas.
+
+### 8.2. Segmentações operacionais
+
+As páginas podem apresentar filtros complementares conforme as características dos produtos e das análises.
+
+Entre os filtros disponibilizados estão:
+
+- CORTE.
+- CORTE FILTRO ANÁLISES.
+- CORTE ANÁLISES.
+
+Essas segmentações permitem direcionar as consultas para diferentes estruturas de informação.
+
+A propagação dos filtros considera os relacionamentos, as medidas e as configurações de interação estabelecidas no modelo.
+
+### 8.3. Contextualização das informações
+
+Os filtros permitem modificar o contexto analítico sem alterar os registros existentes nas fontes de dados.
+
+A estrutura possibilita consultas específicas por período e categoria operacional, respeitando as particularidades das bases relacionadas.
+
+## 9. Gráfico de volume por destinação
+
+### 9.1. Finalidade
+
+A visualização apresenta os volumes de produção conforme as respectivas situações de destinação.
+
+O gráfico permite identificar a distribuição quantitativa da produção entre os diferentes status disponibilizados.
+
+### 9.2. Estrutura visual
+
+- Gráfico de colunas verticais.
+- Situações de destinação no eixo categórico.
+- Volume de produção como valor analítico.
+- Rótulos quantitativos.
+- Diferenciação visual por cores.
+- Informações contextuais por tooltip.
+- Possibilidade de aprofundamento por drill-through.
+
+### 9.3. Classificação visual
+
+| Situação | Representação |
+|---|---|
+| Liberado | Verde. |
+| Redestinado | Vermelho. |
+| Pendente | Amarelo ou laranja. |
+
+A categoria Em Análise também pode ser contemplada conforme as situações aplicáveis ao contexto monitorado.
+
+A apresentação das categorias depende dos registros disponíveis e das configurações do visual.
+
+### 9.4. Aplicações
+
+- Acompanhamento dos volumes liberados.
+- Identificação dos volumes pendentes.
+- Monitoramento dos volumes redestinados.
+- Contextualização dos impactos operacionais.
+- Consulta dos registros detalhados.
+- Apoio ao acompanhamento da destinação dos produtos.
+
+## 10. Gráfico de distribuição das amostras
+
+### 10.1. Finalidade
+
+O gráfico de distribuição das amostras apresenta a participação quantitativa e percentual das diferentes situações operacionais.
+
+### 10.2. Estrutura visual
+
+- Gráfico de rosca.
+- Diferenciação das categorias por cores.
+- Rótulos quantitativos.
+- Rótulos percentuais.
+- Legenda de identificação das situações.
+
+### 10.3. Classificação visual
+
+| Situação | Cor |
+|---|---|
+| Liberado | Verde. |
+| Pendente | Amarelo ou laranja. |
+| Redestinado | Vermelho. |
+
+### 10.4. Interpretação
+
+A visualização permite acompanhar a participação das diferentes situações em relação ao conjunto de amostras contabilizadas no contexto selecionado.
+
+Os percentuais representam a distribuição das amostras consideradas pelo visual, não necessariamente a distribuição do volume de produção.
+
+## 11. Motivos de redestinação
+
+### 11.1. Finalidade
+
+A visualização de motivos de redestinação permite identificar as análises e ocorrências consideradas no acompanhamento das redestinações.
+
+A estrutura complementa os indicadores quantitativos e possibilita consultar informações relacionadas às não conformidades microbiológicas.
+
+### 11.2. Informações apresentadas
+
+- Identificação da análise.
+- Quantidade de não conformidades.
+- Rótulos quantitativos.
+- Informações complementares por tooltip.
+- Indicadores de conformidade e não conformidade.
+
+### 11.3. Regra de negócio — Redestinações e não conformidades
+
+A quantidade de amostras redestinadas pode diferir da quantidade de não conformidades laboratoriais, pois parte das redestinações ocorre em função de desvios identificados durante o processo produtivo.
+
+Portanto:
+
+- Uma redestinação não implica necessariamente uma não conformidade microbiológica.
+- A quantidade de amostras redestinadas não corresponde obrigatoriamente à quantidade de resultados não conformes.
+- Os indicadores possuem critérios de contabilização distintos.
+- Os indicadores não devem ser interpretados como diretamente equivalentes.
+- A diferença entre os indicadores não caracteriza, isoladamente, uma inconsistência.
+- A interpretação deve respeitar os procedimentos operacionais da organização.
+
+Essa regra de negócio é apresentada na própria interface do relatório, facilitando a interpretação adequada das informações.
+
+## 12. Monitoramento da presença de Salmonella
+
+### 12.1. Finalidade
+
+A visualização permite acompanhar a distribuição dos resultados microbiológicos relacionados à pesquisa de Salmonella spp.
+
+### 12.2. Classificação visual
+
+| Resultado | Cor |
+|---|---|
+| Ausência | Verde. |
+| Presença | Vermelho. |
+
+### 12.3. Estrutura visual
+
+- Gráfico de rosca.
+- Quantidade de resultados.
+- Participação percentual.
+- Legenda de identificação.
+- Diferenciação visual entre presença e ausência.
+
+### 12.4. Interpretação
+
+Os resultados apresentados devem ser interpretados conforme o conjunto de análises contabilizadas pela medida correspondente.
+
+A quantidade de resultados microbiológicos não representa necessariamente a quantidade de amostras liberadas, pendentes ou redestinadas.
+
+Os indicadores laboratoriais e de destinação possuem finalidades distintas e devem respeitar as respectivas regras de negócio.
+
+## 13. Tooltips e informações contextuais
+
+### 13.1. Finalidade
+
+O relatório utiliza informações contextuais disponibilizadas ao posicionar o cursor sobre determinados elementos gráficos.
+
+Esse recurso permite apresentar informações complementares sem comprometer a organização da interface principal.
+
+A utilização de tooltips integra a estrutura padronizada das páginas.
+
+### 13.2. Tooltip de resultados microbiológicos
+
+| Informação | Finalidade |
+|---|---|
+| Identificação da análise | Apresentar a análise microbiológica correspondente. |
+| Qtd NC | Apresentar a quantidade de resultados não conformes. |
+| % C | Apresentar o percentual de conformidade. |
+| % NC | Apresentar o percentual de não conformidade. |
+
+A estrutura permite consultar informações quantitativas e proporcionais diretamente no contexto da análise selecionada.
+
+### 13.3. Tooltip de volume de produção
+
+Os gráficos de volume apresentam informações contextuais relacionadas à situação de destinação.
+
+Entre os campos apresentados estão:
+
+- Destinação.
+- Produção em quilogramas.
+
+### 13.4. Benefícios
+
+- Disponibilização de informações complementares.
+- Redução da quantidade de elementos permanentes na interface.
+- Consulta de valores detalhados.
+- Contextualização dos resultados.
+- Melhoria da experiência de exploração dos dados.
+- Preservação da organização visual.
+
+## 14. Navegação por drill-through
+
+### 14.1. Finalidade
+
+O recurso de drill-through foi implementado para permitir o aprofundamento das informações apresentadas nas páginas principais.
+
+A funcionalidade permite acessar páginas complementares contendo registros detalhados, indicadores específicos e informações relacionadas à situação operacional selecionada.
+
+### 14.2. Padronização do recurso
+
+A estrutura de drill-through foi replicada entre as páginas de acompanhamento.
+
+Os usuários podem acessar os detalhamentos correspondentes às situações de:
+
+- Produtos liberados.
+- Produtos pendentes.
+- Produtos redestinados.
+
+A padronização permite utilizar a mesma metodologia de navegação nos diferentes contextos operacionais.
+
+### 14.3. Fluxo de utilização
+
+```text
+Página principal
+       |
+       v
+Seleção de um elemento gráfico
+       |
+       v
+Menu contextual
+       |
+       v
+Drill-through
+       |
+       +-- Liberados
+       +-- Pendentes
+       +-- Redestinados
+       |
+       v
+Página de detalhamento
+       |
+       v
+Botão de retorno
+```
+
+### 14.4. Contexto analítico
+
+O drill-through permite transportar para a página de destino os contextos configurados no relatório.
+
+As páginas complementares também apresentam segmentações próprias, permitindo direcionar as consultas conforme os campos disponibilizados.
+
+O comportamento depende da configuração dos campos de drill-through, dos filtros, das medidas e dos relacionamentos do modelo.
+
+### 14.5. Organização das páginas complementares
+
+As páginas de aprofundamento são organizadas de forma a preservar a navegação principal do relatório.
+
+O acesso às informações detalhadas ocorre conforme a necessidade de investigação do usuário, evitando a concentração excessiva de informações nas páginas consolidadas.
+
+## 15. Página de detalhamento — Produtos pendentes
+
+### 15.1. Finalidade
+
+A estrutura de detalhamento de produtos pendentes foi desenvolvida para permitir o acompanhamento individualizado das amostras que ainda possuem situação pendente.
+
+A página integra informações relacionadas à coleta, ao recebimento laboratorial, à identificação do produto, ao volume pendente e ao tempo de permanência no laboratório.
+
+### 15.2. Organização visual padronizada
+
+```text
++-----------------------------------------------------+
+| Retornar | Segmentações temporais e operacionais    |
++-----------------------------------------------------+
+|                                                     |
+| Tabela detalhada das amostras pendentes              |
+|                                                     |
++-------------------------+---------------------------+
+| Quantidade pendente     | Distribuição por faixa    |
+| por categoria           | de permanência            |
++-------------------------+---------------------------+
+```
+
+### 15.3. Campos apresentados
+
+| Campo | Finalidade |
+|---|---|
+| Data de Coleta | Identificar a data de realização da coleta. |
+| Data de Recebimento | Identificar a data de recebimento da amostra. |
+| Código | Identificar o produto correspondente. |
+| Produto | Apresentar a descrição do produto. |
+| CORTE | Identificar a categoria de corte, quando aplicável. |
+| Qtd Pendente | Apresentar a quantidade pendente contabilizada. |
+| Volume Pendente | Apresentar o volume de produção pendente. |
+| % Produção Pendente | Apresentar o indicador proporcional de produção pendente. |
+| Dias no Laboratório | Apresentar o tempo de permanência calculado. |
+| Faixa de Permanência | Classificar os registros conforme os intervalos definidos. |
+
+### 15.4. Recursos visuais
+
+- Tabela de registros individualizados.
+- Alternância de cores entre linhas.
+- Ordenação dos registros.
+- Totalização dos campos configurados.
+- Formatação condicional.
+- Segmentações temporais e operacionais.
+- Botão de retorno.
+- Gráficos complementares.
+
+### 15.5. Aplicações operacionais
+
+- Identificação das amostras pendentes.
+- Consulta das datas de coleta e recebimento.
+- Identificação dos produtos envolvidos.
+- Monitoramento dos volumes pendentes.
+- Acompanhamento da permanência no laboratório.
+- Identificação das amostras com maior tempo de permanência.
+- Apoio à priorização das consultas.
+- Redução da necessidade de buscas manuais nas bases.
+
+## 16. Monitoramento do tempo de permanência no laboratório
+
+### 16.1. Finalidade
+
+O monitoramento do tempo de permanência permite acompanhar o período associado às amostras pendentes no laboratório.
+
+A funcionalidade complementa a gestão dos volumes e das quantidades pendentes, disponibilizando uma perspectiva temporal do acompanhamento operacional.
+
+### 16.2. Indicadores utilizados
+
+- Dias no Laboratório.
+- Faixa de Permanência.
+- Distribuição das amostras por faixa de permanência.
+
+O cálculo dos dias e os critérios de classificação são estabelecidos pelas medidas e regras implementadas no modelo.
+
+### 16.3. Faixas de permanência
+
+Entre as faixas utilizadas na classificação estão:
+
+| Faixa | Representação visual na tabela |
+|---|---|
+| Até 3 dias | Verde claro. |
+| 4 a 7 dias | Amarelo. |
+| 8 a 15 dias | Laranja. |
+
+A formatação condicional permite diferenciar visualmente os intervalos de permanência.
+
+A classificação completa deve respeitar as faixas estabelecidas nas regras do modelo.
+
+### 16.4. Formatação condicional
+
+A coluna Faixa de Permanência utiliza cores de fundo para destacar a classificação dos registros.
+
+Esse recurso facilita:
+
+- Identificação visual dos intervalos.
+- Consulta das amostras pendentes.
+- Diferenciação dos tempos de permanência.
+- Priorização das investigações.
+- Acompanhamento operacional.
+
+### 16.5. Interpretação
+
+A classificação por faixa de permanência constitui um recurso de monitoramento temporal.
+
+A inclusão de uma amostra em determinada faixa não representa automaticamente uma não conformidade laboratorial ou descumprimento de prazo.
+
+A interpretação deve considerar os critérios aplicáveis à análise, os procedimentos laboratoriais e as regras de negócio da organização.
+
+## 17. Quantidade pendente por categoria
+
+### 17.1. Finalidade
+
+A visualização permite identificar a distribuição das amostras pendentes entre as categorias operacionais aplicáveis, como os diferentes cortes de produtos.
+
+### 17.2. Estrutura visual
+
+- Gráfico de colunas verticais.
+- Categorias no eixo horizontal.
+- Quantidade pendente como valor analítico.
+- Colunas na cor amarelo-alaranjada.
+- Rótulos quantitativos.
+
+### 17.3. Aplicações
+
+- Identificação das categorias com maior quantidade de pendências.
+- Contextualização das amostras pendentes.
+- Apoio ao acompanhamento dos produtos.
+- Complementação da tabela de registros individualizados.
+
+## 18. Distribuição por faixa de permanência
+
+### 18.1. Finalidade
+
+O gráfico de rosca permite acompanhar a distribuição das amostras pendentes conforme os intervalos de permanência no laboratório.
+
+### 18.2. Estrutura visual
+
+- Gráfico de rosca.
+- Faixas de permanência como categorias.
+- Quantidade de registros por faixa.
+- Rótulos quantitativos.
+- Rótulos percentuais.
+- Legenda de identificação.
+
+### 18.3. Aplicações
+
+- Acompanhamento proporcional das pendências.
+- Identificação da concentração de amostras por intervalo.
+- Contextualização do tempo de permanência.
+- Apoio à gestão operacional.
+
+A visualização complementa a classificação individualizada apresentada na tabela.
+
+## 19. Página de detalhamento — Produtos redestinados
+
+### 19.1. Finalidade
+
+A estrutura de detalhamento de produtos redestinados permite consultar os registros de produção associados à redestinação e acompanhar informações relacionadas aos resultados microbiológicos.
+
+### 19.2. Organização visual padronizada
+
+```text
++-----------------------------------------------------+
+| Retornar | Segmentações temporais e operacionais    |
++-----------------------------------------------------+
+|                                                     |
+| Tabela de produção redestinada                       |
+|                                                     |
++-------------------------+---------------------------+
+| Registros de análises   | Presença e ausência       |
+| microbiológicas         | de Salmonella             |
++-------------------------+---------------------------+
+```
+
+### 19.3. Tabela de produção
+
+| Campo | Finalidade |
+|---|---|
+| Data de Produção | Identificar a data de produção. |
+| Código | Identificar o produto correspondente. |
+| Produto | Apresentar a descrição do produto. |
+| CORTE | Identificar a categoria de corte, quando aplicável. |
+| PRODUÇÃO (KG) | Apresentar o volume de produção contabilizado. |
+
+A tabela permite consultar os registros individualizados e o volume associado ao contexto de detalhamento.
+
+### 19.4. Tabela de análises microbiológicas
+
+| Campo | Finalidade |
+|---|---|
+| Date | Identificar a referência temporal do registro. |
+| PRODUTO | Apresentar a identificação do produto analisado. |
+| ANÁLISES | Identificar a análise microbiológica. |
+| C/NC | Apresentar a classificação de conformidade. |
+
+### 19.5. Gráfico de resultados microbiológicos
+
+A página apresenta um gráfico de rosca destinado à distribuição dos resultados de presença e ausência de Salmonella, conforme o contexto analítico aplicável.
+
+A visualização utiliza:
+
+- Vermelho para presença.
+- Verde para ausência.
+- Quantidades de resultados.
+- Percentuais de participação.
+- Legenda de identificação.
+
+### 19.6. Integração das informações
+
+A apresentação conjunta dos registros de produção e dos resultados microbiológicos permite contextualizar diferentes informações relacionadas às redestinações.
+
+Entretanto, a existência de registros na mesma página não estabelece automaticamente correspondência individual entre cada registro de produção e cada resultado laboratorial.
+
+A interpretação deve preservar a granularidade das bases e a regra de negócio relacionada às redestinações decorrentes de desvios de processo.
+
+## 20. Página de detalhamento — Produtos liberados
+
+### 20.1. Finalidade
+
+A estrutura de detalhamento de produtos liberados foi desenvolvida para permitir a consulta dos registros de produção classificados como liberados.
+
+A página apresenta informações individualizadas e a distribuição do volume liberado por categoria operacional.
+
+### 20.2. Organização visual padronizada
+
+```text
++-----------------------------------------------------+
+| Retornar | Segmentações temporais e operacionais    |
++-----------------------------------------------------+
+|                                                     |
+| Tabela de registros de produção liberada             |
+|                                                     |
++-----------------------------------------------------+
+|                                                     |
+| Distribuição do volume liberado                     |
+|                                                     |
++-----------------------------------------------------+
+```
+
+### 20.3. Campos apresentados
+
+| Campo | Finalidade |
+|---|---|
+| Date | Identificar a referência temporal do registro. |
+| Código | Identificar o produto correspondente. |
+| Produto | Apresentar a descrição do produto. |
+| CORTE | Identificar a categoria de corte, quando aplicável. |
+| Produção Liberada | Apresentar o volume de produção liberado. |
+
+### 20.4. Recursos visuais
+
+- Tabela de registros individualizados.
+- Totalização do volume liberado.
+- Ordenação de registros.
+- Rolagem vertical e horizontal.
+- Segmentações temporais.
+- Segmentações operacionais.
+- Gráfico de distribuição do volume.
+- Botão de retorno.
+
+### 20.5. Aplicações
+
+- Consulta dos produtos liberados.
+- Identificação dos volumes associados.
+- Acompanhamento da produção liberada.
+- Contextualização por categoria.
+- Consulta dos registros por período.
+- Apoio ao acompanhamento operacional.
+
+## 21. Distribuição do volume liberado
+
+### 21.1. Finalidade
+
+A visualização apresenta a distribuição do volume de produção liberado entre as categorias disponibilizadas.
+
+### 21.2. Estrutura visual
+
+- Gráfico de linhas.
+- Linha na cor verde.
+- Categorias operacionais.
+- Rótulos quantitativos.
+- Volume liberado como valor analítico.
+
+### 21.3. Interpretação
+
+Quando o eixo horizontal representa categorias, como os cortes dos produtos, a visualização possui finalidade de representação da distribuição dos volumes.
+
+Nessa configuração, a linha não constitui uma série temporal.
+
+Sua interpretação deve considerar os volumes associados a cada categoria.
+
+## 22. Formatação condicional
+
+A formatação condicional integra a estrutura padronizada de detalhamento das amostras pendentes.
+
+Sua aplicação permite classificar visualmente os registros conforme as faixas de permanência no laboratório.
+
+A estrutura contribui para:
+
+- Identificação rápida das categorias.
+- Diferenciação dos registros.
+- Acompanhamento das amostras pendentes.
+- Priorização das consultas.
+- Redução do esforço de interpretação das tabelas.
+
+A formatação deve preservar a correspondência entre as cores e os critérios de classificação definidos no modelo.
+
+## 23. Navegação e botões de retorno
+
+As páginas complementares apresentam botões de retorno posicionados na região superior esquerda.
+
+A funcionalidade permite retornar à página de origem após a consulta das informações detalhadas.
+
+A utilização conjunta de drill-through e botões de retorno proporciona uma estrutura de navegação direcionada e padronizada.
+
+```text
+Indicador consolidado
+         |
+         v
+Visualização analítica
+         |
+         v
+Drill-through
+         |
+         v
+Registros individualizados
+         |
+         v
+Retorno à página principal
+```
+
+A estrutura evita a necessidade de concentrar todas as informações operacionais nas páginas principais.
+
+## 24. Níveis de exploração analítica
+
+O relatório contempla diferentes níveis de consulta, replicados em sua arquitetura visual.
+
+| Nível | Estrutura | Finalidade |
+|---|---|---|
+| 1 | Indicadores consolidados | Acompanhamento geral da situação das amostras e da produção. |
+| 2 | Gráficos de distribuição | Identificação das situações operacionais e dos volumes. |
+| 3 | Resultados microbiológicos | Acompanhamento da conformidade e dos resultados laboratoriais. |
+| 4 | Tooltips | Consulta de informações contextuais complementares. |
+| 5 | Drill-through | Acesso às páginas específicas de detalhamento. |
+| 6 | Registros individualizados | Consulta das informações operacionais. |
+| 7 | Monitoramento de permanência | Acompanhamento temporal das amostras pendentes. |
+
+A organização permite selecionar o nível de detalhamento conforme a necessidade operacional.
+
+## 25. Regras de interpretação visual
+
+A interpretação dos indicadores deve considerar as particularidades das informações apresentadas.
+
+| Elemento | Orientação |
+|---|---|
+| Quantidade de amostras | Interpretar conforme os critérios de contabilização implementados. |
+| Volume de produção | Considerar a unidade de medida e o contexto selecionado. |
+| Amostras redestinadas | Considerar os critérios operacionais de destinação. |
+| Resultados não conformes | Considerar os critérios específicos das análises laboratoriais. |
+| Redestinação e não conformidade | Não interpretar os indicadores como diretamente equivalentes. |
+| Presença de Salmonella | Considerar o conjunto de resultados microbiológicos contabilizados. |
+| Percentuais | Respeitar os denominadores e contextos das medidas utilizadas. |
+| Dias no Laboratório | Interpretar conforme a metodologia de cálculo estabelecida. |
+| Faixa de Permanência | Considerar os intervalos de classificação definidos. |
+| Gráficos por categoria | Interpretar como distribuição categórica. |
+| Drill-through | Considerar o contexto de filtragem transportado para a página. |
+| Padronização visual | Não pressupor equivalência entre regras específicas de mercados diferentes. |
+
+Essas orientações constituem parte da metodologia de utilização do relatório.
+
+## 26. Integração entre produção e análises laboratoriais
+
+O desenvolvimento visual considera a integração de informações provenientes de diferentes estruturas de dados.
+
+```text
+Informações de produção
+          |
+          +-- Código
+          +-- Produto
+          +-- Categoria
+          +-- Volume
+          +-- Destinação
+          |
+          +------------------------+
+                                   |
+                                   v
+                          BI Gestão de Análises
+                                   ^
+                                   |
+          +------------------------+
+          |
+Informações laboratoriais
+          |
+          +-- Coleta
+          +-- Recebimento
+          +-- Análise
+          +-- Resultado
+          +-- Conformidade
+          +-- Permanência
+```
+
+A integração permite acompanhar os resultados laboratoriais juntamente com as informações operacionais relacionadas à produção e à destinação.
+
+A estrutura deve preservar as diferenças de granularidade entre os registros de produção, as amostras e os resultados analíticos.
+
+## 27. Integração com o monitoramento das bases
+
+A disponibilidade das informações apresentadas depende da integridade das fontes de dados e da atualização do modelo semântico.
+
+```text
+Fontes de dados
+       |
+       v
+Tratamento e consolidação
+       |
+       v
+Power Query
+       |
+       v
+Modelo semântico
+       |
+       v
+Medidas DAX
+       |
+       v
+Indicadores e visualizações
+       |
+       v
+Power BI Service
+```
+
+Os procedimentos relacionados às fontes, à modelagem, ao tratamento e ao monitoramento das atualizações encontram-se detalhados nas respectivas documentações técnicas do projeto.
+
+A atualização das fontes e a atualização do modelo semântico devem ser acompanhadas conforme suas respectivas configurações.
+
+## 28. Experiência do usuário
+
+O desenvolvimento visual buscou facilitar a utilização do relatório pelos profissionais envolvidos na gestão das análises e na destinação dos produtos.
+
+Entre os princípios aplicados estão:
+
+- Centralização dos indicadores.
+- Padronização global da interface.
+- Diferenciação visual das situações operacionais.
+- Organização hierárquica das informações.
+- Disponibilização de filtros.
+- Consulta contextual por tooltip.
+- Navegação direcionada por drill-through.
+- Separação entre informações consolidadas e detalhadas.
+- Identificação visual das faixas de permanência.
+- Apresentação de regras de negócio diretamente na interface.
+- Continuidade da experiência entre mercados.
+- Redução da necessidade de consultas manuais.
+
+A replicação da estrutura permite que o usuário, ao aprender a utilizar uma página, reconheça a metodologia de navegação e aprofundamento das demais páginas.
+
+## 29. Integração com o Power BI Service
+
+O relatório é disponibilizado por meio do Power BI Service.
+
+A publicação permite acessar as páginas, visualizações e funcionalidades interativas conforme as permissões estabelecidas.
+
+A disponibilidade das informações depende:
+
+- Das permissões de acesso.
+- Da disponibilidade das fontes de dados.
+- Das credenciais configuradas.
+- Da atualização das bases.
+- Da atualização do modelo semântico.
+- Da integridade dos relacionamentos.
+- Do funcionamento das medidas DAX.
+- Da preservação das configurações de interação.
+
+As funcionalidades de drill-through, tooltip e navegação devem ser preservadas durante futuras alterações e publicações do relatório.
+
+## 30. Funcionalidades implementadas
+
+| Funcionalidade | Situação |
+|---|---|
+| Arquitetura visual padronizada | Implementada. |
+| Páginas específicas de acompanhamento | Implementada. |
+| Cartões de indicadores | Implementada. |
+| Monitoramento das situações das amostras | Implementada. |
+| Monitoramento dos volumes de produção | Implementada. |
+| Distribuição percentual das amostras | Implementada. |
+| Visualização de motivos de redestinação | Implementada. |
+| Monitoramento de resultados microbiológicos | Implementada. |
+| Segmentações temporais | Implementada. |
+| Segmentações operacionais | Implementada conforme o contexto. |
+| Informações contextuais por tooltip | Implementada. |
+| Drill-through de produtos liberados | Implementada na arquitetura padronizada. |
+| Drill-through de produtos pendentes | Implementada na arquitetura padronizada. |
+| Drill-through de produtos redestinados | Implementada na arquitetura padronizada. |
+| Tabelas de registros individualizados | Implementada. |
+| Indicadores de permanência no laboratório | Implementada. |
+| Classificação por faixa de permanência | Implementada. |
+| Formatação condicional | Implementada. |
+| Botões de retorno | Implementada. |
+| Orientação visual sobre regras de negócio | Implementada. |
+| Disponibilização no Power BI Service | Implementada. |
+
+## 31. Riscos potenciais relacionados à manutenção
+
+Os riscos apresentados possuem caráter preventivo e não representam necessariamente falhas existentes na versão atual.
+
+| Risco potencial | Consequência possível | Controle recomendado |
+|---|---|---|
+| Alteração dos critérios de destinação | Classificação inadequada dos produtos. | Preservar as regras de negócio. |
+| Alteração dos relacionamentos | Modificação dos contextos analíticos. | Revalidar os relacionamentos e filtros. |
+| Duplicação de registros | Superestimação de quantidades ou volumes. | Preservar a granularidade das bases. |
+| Alteração das medidas DAX | Modificação dos indicadores. | Comparar os resultados anteriores e posteriores. |
+| Alteração dos campos de drill-through | Perda do contexto de detalhamento. | Testar a navegação após alterações. |
+| Alteração dos campos dos tooltips | Perda de informações complementares. | Conferir as configurações dos visuais. |
+| Alteração das datas de referência | Classificação inadequada da permanência. | Validar a metodologia temporal. |
+| Alteração das faixas de permanência | Classificação visual incompatível. | Preservar os critérios definidos. |
+| Falha na atualização das bases | Informações operacionais desatualizadas. | Acompanhar as fontes de dados. |
+| Falha na atualização do modelo | Divergência entre as bases e o relatório. | Acompanhar o histórico de atualização. |
+| Interpretação inadequada das redestinações | Conclusões incompatíveis com as regras de negócio. | Preservar as orientações da interface. |
+| Confusão entre amostras e volume | Interpretação inadequada dos indicadores. | Preservar as unidades e definições. |
+| Alterações isoladas no layout | Perda da padronização entre páginas. | Preservar a arquitetura visual estabelecida. |
+| Replicação inadequada de medidas | Aplicação de critérios incompatíveis com determinado mercado. | Validar as particularidades de cada contexto. |
+
+## 32. Procedimentos recomendados de manutenção
+
+Antes de realizar alterações nas páginas ou visualizações, recomenda-se:
+
+1. Identificar a finalidade da alteração.
+2. Conferir os campos utilizados.
+3. Verificar as medidas DAX associadas.
+4. Avaliar os relacionamentos do modelo.
+5. Preservar os critérios de destinação.
+6. Conferir a granularidade dos registros.
+7. Validar as unidades de medida.
+8. Conferir os filtros temporais.
+9. Avaliar as segmentações operacionais.
+10. Testar os indicadores consolidados.
+11. Conferir os resultados microbiológicos.
+12. Validar os indicadores de permanência.
+13. Preservar as faixas de classificação.
+14. Testar a formatação condicional.
+15. Conferir as informações dos tooltips.
+16. Testar as páginas de drill-through.
+17. Conferir os botões de retorno.
+18. Avaliar a necessidade de replicar a alteração nas demais páginas.
+19. Preservar as particularidades de cada mercado.
+20. Comparar os resultados anteriores e posteriores.
+21. Testar o relatório após a publicação.
+22. Registrar as alterações realizadas.
+
+Esses procedimentos constituem recomendações preventivas para a continuidade da manutenção do projeto.
+
+## 33. Checklist de manutenção e validação
+
+| Item | Critério de conferência |
+|---|---|
+| Amostras liberadas | Preservação dos critérios de contabilização. |
+| Amostras pendentes | Correspondência com os registros considerados. |
+| Amostras redestinadas | Preservação das regras de destinação. |
+| Volume de produção | Correspondência com as unidades e critérios definidos. |
+| Resultados microbiológicos | Classificação adequada dos resultados. |
+| Presença e ausência | Correspondência com os resultados das análises. |
+| Motivos de redestinação | Preservação das regras de negócio. |
+| Percentuais | Consistência dos denominadores. |
+| Filtros temporais | Contextualização adequada dos períodos. |
+| Filtros operacionais | Preservação do comportamento configurado. |
+| Tooltips | Correspondência com o elemento selecionado. |
+| Drill-through | Transporte adequado dos contextos configurados. |
+| Tabelas detalhadas | Correspondência com os registros considerados. |
+| Dias no Laboratório | Preservação da metodologia de cálculo. |
+| Faixas de permanência | Correspondência com os critérios estabelecidos. |
+| Formatação condicional | Correspondência entre classificação e cor. |
+| Botões de retorno | Funcionamento da navegação. |
+| Padronização visual | Continuidade da estrutura entre páginas. |
+| Particularidades dos mercados | Preservação dos critérios específicos. |
+| Atualização | Correspondência com as fontes disponíveis. |
+| Publicação | Funcionamento no Power BI Service. |
+
+O checklist constitui um procedimento recomendado para futuras manutenções.
+
+## 34. Diferenciais técnicos
+
+- Integração entre informações de produção e análises laboratoriais.
+- Centralização dos indicadores de gestão de análises.
+- Desenvolvimento de uma arquitetura visual replicável.
+- Padronização funcional entre mercados e programas de monitoramento.
+- Desenvolvimento de páginas específicas por contexto operacional.
+- Monitoramento das situações de destinação.
+- Acompanhamento dos volumes de produção.
+- Diferenciação entre quantidade de amostras e volume produtivo.
+- Desenvolvimento de indicadores quantitativos e proporcionais.
+- Monitoramento de resultados microbiológicos.
+- Acompanhamento da presença e ausência de Salmonella.
+- Identificação dos motivos de redestinação.
+- Desenvolvimento de informações contextuais por tooltip.
+- Implementação de navegação por drill-through.
+- Replicação das estruturas de aprofundamento.
+- Disponibilização de registros individualizados.
+- Monitoramento da permanência no laboratório.
+- Classificação das amostras por faixas temporais.
+- Aplicação de formatação condicional.
+- Incorporação de regras de negócio à interface.
+- Padronização visual institucional.
+- Aplicação de Business Intelligence à gestão laboratorial e industrial.
+
+## 35. Possíveis melhorias futuras
+
+A arquitetura desenvolvida permite a incorporação de funcionalidades complementares conforme as necessidades da organização.
+
+Entre as possibilidades de evolução estão:
+
+- Desenvolvimento de indicadores de tempo médio de permanência.
+- Desenvolvimento de indicadores de tempo mediano de permanência.
+- Acompanhamento dos tempos por tipo de análise.
+- Desenvolvimento de indicadores de cumprimento de prazos específicos.
+- Monitoramento da evolução histórica das pendências.
+- Desenvolvimento de alertas relacionados à permanência das amostras.
+- Desenvolvimento de análises de Pareto dos motivos de redestinação.
+- Desenvolvimento de indicadores proporcionais por produto.
+- Desenvolvimento de indicadores de volume pendente por faixa de permanência.
+- Desenvolvimento de indicadores de qualidade das bases.
+- Aprimoramento do monitoramento das atualizações.
+- Formalização de um dicionário de indicadores.
+- Aprimoramento da acessibilidade visual.
+- Formalização de um modelo de página para futuras inclusões de mercados ou programas.
+
+As possibilidades apresentadas possuem caráter evolutivo e não constituem necessariamente pendências funcionais do projeto.
+
+## 36. Competências técnicas aplicadas
+
+- Business Intelligence.
+- Microsoft Power BI Desktop.
+- Microsoft Power BI Service.
+- Power Query.
+- Linguagem DAX.
+- Modelagem dimensional.
+- Integração de fontes de dados.
+- Desenvolvimento de dashboards.
+- Visualização de dados.
+- Desenvolvimento de indicadores.
+- Análise de resultados laboratoriais.
+- Análise de conformidade microbiológica.
+- Monitoramento de amostras.
+- Gestão de volumes de produção.
+- Análise de destinação de produtos.
+- Análise temporal.
+- Desenvolvimento de indicadores de permanência.
+- Formatação condicional.
+- Desenvolvimento de tooltips.
+- Desenvolvimento de páginas de drill-through.
+- Padronização de interfaces analíticas.
+- Desenvolvimento de arquiteturas visuais replicáveis.
+- Controle de Qualidade Industrial.
+- Documentação técnica.
+
+## 37. Evidências visuais
+
+As páginas CMS África e KFC foram selecionadas como exemplos representativos da arquitetura visual e funcional implementada no relatório.
+
+A seleção dessas páginas possui finalidade demonstrativa, uma vez que a estrutura é padronizada e replicada entre as demais páginas de acompanhamento.
+
+### Evidência 01 — CMS África
+
+Apresentação dos indicadores de amostras liberadas, pendentes e redestinadas, volume total, distribuição dos volumes por destinação e motivos de redestinação.
+
+### Evidência 02 — Tooltip de resultados microbiológicos
+
+Apresentação contextual da identificação da análise, quantidade de não conformidades, percentual de conformidade e percentual de não conformidade.
+
+### Evidência 03 — KFC
+
+Apresentação dos indicadores consolidados, filtros operacionais, distribuição dos volumes, situação das amostras, resultados de Salmonella e opções de navegação por drill-through.
+
+### Evidência 04 — Detalhamento de produtos pendentes
+
+Apresentação dos registros individualizados, datas de coleta e recebimento, volumes pendentes, indicadores de permanência, classificação por faixa e distribuição das pendências.
+
+### Evidência 05 — Detalhamento de produtos redestinados
+
+Apresentação dos registros de produção, informações microbiológicas individualizadas e distribuição dos resultados de presença e ausência de Salmonella.
+
+### Evidência 06 — Detalhamento de produtos liberados
+
+Apresentação dos registros de produção liberada e distribuição dos volumes por categoria.
+
+As evidências demonstram os componentes da arquitetura padronizada, não sendo necessária a reprodução individual de todas as páginas para exemplificar os recursos desenvolvidos.
+
+## 38. Confidencialidade
+
+Os registros de produção, volumes industriais, códigos de produtos, descrições comerciais, resultados laboratoriais, informações microbiológicas, critérios de destinação e demais informações corporativas devem permanecer protegidos.
+
+A disponibilização pública de capturas de tela, arquivos PDF, bases de dados ou relatórios depende da autorização aplicável.
+
+Para fins demonstrativos e de portfólio profissional, recomenda-se utilizar:
+
+- Bases de dados fictícias ou anonimizadas.
+- Códigos demonstrativos.
+- Descrições genéricas de produtos.
+- Volumes simulados.
+- Resultados microbiológicos fictícios.
+- Identidade visual não institucional, quando necessário.
+
+A documentação apresenta a metodologia, a arquitetura visual e os recursos desenvolvidos, sem reproduzir os resultados quantitativos reais da organização.
+
+## 39. Considerações finais
+
+O BI de Gestão de Análises foi desenvolvido para centralizar o acompanhamento das informações laboratoriais e operacionais relacionadas à destinação dos produtos industriais.
+
+A estrutura visual integra indicadores consolidados, informações de produção, resultados microbiológicos, motivos de redestinação e recursos de monitoramento das amostras pendentes.
+
+A implementação de tooltips, páginas de drill-through, tabelas detalhadas e indicadores de permanência amplia a capacidade de exploração das informações.
+
+A arquitetura visual e funcional padronizada permite replicar a metodologia de acompanhamento entre os diferentes mercados, programas de monitoramento e categorias de produtos, preservando as respectivas particularidades operacionais.
+
+A separação entre páginas principais e páginas de aprofundamento permite atender diferentes necessidades de consulta, desde o acompanhamento consolidado até a investigação individualizada dos registros.
+
+A incorporação das regras de negócio à interface contribui para a interpretação adequada dos indicadores.
+
+A documentação técnica busca assegurar a continuidade da solução, facilitar a transferência de conhecimento e orientar futuras manutenções.
+
+## 40. Autoria
+
+**Anne Caroline Marquez Bragante**
+
+Desenvolvimento de soluções de Business Intelligence aplicadas ao Controle de Qualidade Industrial, com integração entre gestão de análises laboratoriais, modelagem dimensional, tratamento de dados, indicadores operacionais, monitoramento de amostras e desenvolvimento de arquiteturas analíticas padronizadas.
